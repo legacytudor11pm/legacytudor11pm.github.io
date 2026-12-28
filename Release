@@ -1,0 +1,8 @@
+Origin: Tudor 69 Legacy
+Label: Tudor 69 Legacy
+Suite: stable
+Version: 1.0
+Codename: legacy
+Architectures: iphoneos-arm
+Components: main
+Description: Tweaks for older iPhones
