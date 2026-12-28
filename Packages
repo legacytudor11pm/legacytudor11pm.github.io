@@ -144,7 +144,7 @@ SHA256: 680bb73da7568915b2f175b697e2a3ae3e3a9d5e76a4c0952ad94454acbf35fd
 
 Package: com.tudor.fifthseat
 Name: Fifth Seat
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm
 Maintainer: Tudor Stefan
 Author: Tudor Stefan
@@ -154,11 +154,11 @@ Installed-Size: 205
 Description: Five or six icons in the dock
 Depiction: https://legacytudor11pm.github.io/depictions/fifthseat.html
 Icon: https://legacytudor11pm.github.io/icons/fifthseat.png
-Filename: debs/com.tudor.fifthseat_1.0.0_iphoneos-arm.deb
-Size: 41238
-MD5sum: 6f25689bffc0bfc423e45fa2ac82b29c
-SHA1: 34e70d4101da06935927553aa7cdd12c5051f3be
-SHA256: ecff2a5d5968b924415b1714e4d7fff7e6fa7080d23cef1ed5f57cefa6822308
+Filename: debs/com.tudor.fifthseat_1.0.1_iphoneos-arm.deb
+Size: 41364
+MD5sum: 1fd8659aa58a208fc31ca7e3004c4ee0
+SHA1: 7d63fac5cc3f9e74fc82690f590fda286c205ed9
+SHA256: 2a07760e1ce5d171023c58473ef312a48fe98c9735d06eaacce94643795230d8
 
 Package: com.tudor.fulltank
 Name: Full Tank
