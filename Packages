@@ -1,3 +1,75 @@
+Package: com.tudor.barberpole
+Name: Barber Pole
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 256
+Description: Progress bars with turning stripes
+Depiction: https://legacytudor11pm.github.io/depictions/barberpole.html
+Icon: https://legacytudor11pm.github.io/icons/barberpole.png
+Filename: debs/com.tudor.barberpole_1.0.0_iphoneos-arm.deb
+Size: 50756
+MD5sum: ff2619168603fa6c57a82fd5d2ae70ce
+SHA1: e0aeaa5602bbecd58a28ab28f2c79a3638b39c9c
+SHA256: 61ba1b9c56be25c892463b11da4ddab592888f57e526045096f3028467593134
+
+Package: com.tudor.bedside
+Name: Bedside
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 254
+Description: Lay it on its side and it is a clock
+Depiction: https://legacytudor11pm.github.io/depictions/bedside.html
+Icon: https://legacytudor11pm.github.io/icons/bedside.png
+Filename: debs/com.tudor.bedside_1.0.0_iphoneos-arm.deb
+Size: 53916
+MD5sum: df8b8130798376d8a18244bbfe04b59f
+SHA1: cefd0e0ae2c33ed405d4fc39a0a541c5b21e51e5
+SHA256: 75f8a20f3ee6ec652c3b4a5e0ac72107dc6364a1ba7f0ee5868deb7452dff7b1
+
+Package: com.tudor.chop
+Name: Chop
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 207
+Description: Two chops switch on the light
+Depiction: https://legacytudor11pm.github.io/depictions/chop.html
+Icon: https://legacytudor11pm.github.io/icons/chop.png
+Filename: debs/com.tudor.chop_1.0.0_iphoneos-arm.deb
+Size: 44286
+MD5sum: 306a1e73b0d266db79ef3bbe9856ddc4
+SHA1: 4bc069e10557a1b1bd0a51a45ae87b093aca9fea
+SHA256: f7208e9ffe1199e08419dc6f32146cdc7b71bb5dd48a33bcfbcae7e73f07395c
+
+Package: com.tudor.clicky
+Name: Clicky
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 301
+Description: Buttons that click
+Depiction: https://legacytudor11pm.github.io/depictions/clicky.html
+Icon: https://legacytudor11pm.github.io/icons/clicky.png
+Filename: debs/com.tudor.clicky_1.0.0_iphoneos-arm.deb
+Size: 50700
+MD5sum: 5abcc338003d90ff0e69bf6f99dbab54
+SHA1: 7923717ac2c1f4d26f448c9c421cfbf4afc50fdd
+SHA256: 14f4f03c96808ec2d2452994b18e2e0df5b5ffae5b4d654015483119ae7c33d3
+
 Package: com.tudor.cracked
 Name: Cracked
 Version: 1.0.0
@@ -15,6 +87,150 @@ Size: 98726
 MD5sum: e79bc998d5592fa9bc18e1df7de9be9a
 SHA1: f7f53cc1a661529201232869b566cd49fb96b8fe
 SHA256: f0697267ff48448bf121e70beea27e1020764b5538685167ea97d5347047287d
+
+Package: com.tudor.daysleft
+Name: Days Left
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 253
+Description: Counts the days on your Lock Screen
+Depiction: https://legacytudor11pm.github.io/depictions/daysleft.html
+Icon: https://legacytudor11pm.github.io/icons/daysleft.png
+Filename: debs/com.tudor.daysleft_1.0.0_iphoneos-arm.deb
+Size: 46718
+MD5sum: 54fc9118569b12a9269235155d786cca
+SHA1: 6c4e7ba6d87ba5e3e1236dd88f4ab80e6a6a977c
+SHA256: dba95fddb934a10b41e6b95d9133027b27358b8f16c577e2112de691044a26e7
+
+Package: com.tudor.dimmer
+Name: Dimmer
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 13.0)
+Installed-Size: 223
+Description: Slide along the status bar for brightness
+Depiction: https://legacytudor11pm.github.io/depictions/dimmer.html
+Icon: https://legacytudor11pm.github.io/icons/dimmer.png
+Filename: debs/com.tudor.dimmer_1.0.0_iphoneos-arm.deb
+Size: 47172
+MD5sum: 457265a55ad1a450eda496d59a4c6270
+SHA1: 7662de930053009142e1227582b7026147b19962
+SHA256: 46f5cf6c77097de6c7410d95ab14e8489f1784a85b84bc516a2e8bac7361e1f7
+
+Package: com.tudor.facedown
+Name: Face Down
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 254
+Description: Lay it on its face and it sleeps
+Depiction: https://legacytudor11pm.github.io/depictions/facedown.html
+Icon: https://legacytudor11pm.github.io/icons/facedown.png
+Filename: debs/com.tudor.facedown_1.0.0_iphoneos-arm.deb
+Size: 51762
+MD5sum: 0ea17b5a677b94cefabe17ecffe0dc91
+SHA1: a8dd7d533322be191bd70796eb23589deb455273
+SHA256: 680bb73da7568915b2f175b697e2a3ae3e3a9d5e76a4c0952ad94454acbf35fd
+
+Package: com.tudor.fifthseat
+Name: Fifth Seat
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 13.0)
+Installed-Size: 205
+Description: Five or six icons in the dock
+Depiction: https://legacytudor11pm.github.io/depictions/fifthseat.html
+Icon: https://legacytudor11pm.github.io/icons/fifthseat.png
+Filename: debs/com.tudor.fifthseat_1.0.0_iphoneos-arm.deb
+Size: 41238
+MD5sum: 6f25689bffc0bfc423e45fa2ac82b29c
+SHA1: 34e70d4101da06935927553aa7cdd12c5051f3be
+SHA256: ecff2a5d5968b924415b1714e4d7fff7e6fa7080d23cef1ed5f57cefa6822308
+
+Package: com.tudor.fulltank
+Name: Full Tank
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 1172
+Description: Hear when the battery is full
+Depiction: https://legacytudor11pm.github.io/depictions/fulltank.html
+Icon: https://legacytudor11pm.github.io/icons/fulltank.png
+Filename: debs/com.tudor.fulltank_1.0.0_iphoneos-arm.deb
+Size: 281156
+MD5sum: a75e6007716820921954c3219c85acde
+SHA1: 87409f804461afdcf3a950e0d4bc4949696375c4
+SHA256: 9caca5fffaa8d2e042140e5c68ef2951d40dc27a711d2ae1c8baa204fc45544a
+
+Package: com.tudor.gloss
+Name: Gloss
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 206
+Description: Glossy icons, as they used to be
+Depiction: https://legacytudor11pm.github.io/depictions/gloss.html
+Icon: https://legacytudor11pm.github.io/icons/gloss.png
+Filename: debs/com.tudor.gloss_1.0.0_iphoneos-arm.deb
+Size: 44358
+MD5sum: b941ded5b2c6b84ad733a66f629bed85
+SHA1: d5aa8aef9de31b250a41ecb849c61cf740ab524b
+SHA256: f1bcccfc59856a5e3ad906b5fb69a8dc13eb30b89538f5457e1c6f3b4e64c8ba
+
+Package: com.tudor.grease
+Name: Grease
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 205
+Description: Choose how far your lists roll
+Depiction: https://legacytudor11pm.github.io/depictions/grease.html
+Icon: https://legacytudor11pm.github.io/icons/grease.png
+Filename: debs/com.tudor.grease_1.0.0_iphoneos-arm.deb
+Size: 42260
+MD5sum: 4f0a4d0d8f13d1140c63be87562f7973
+SHA1: 24210080fcc60f7d7031369a75349554bc91817c
+SHA256: 2924a85889493a5326d468510bcab212ce1794302477d99d8be42a510d1e2ac7
+
+Package: com.tudor.hourglass
+Name: Hourglass
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 256
+Description: Waiting, with an hourglass
+Depiction: https://legacytudor11pm.github.io/depictions/hourglass.html
+Icon: https://legacytudor11pm.github.io/icons/hourglass.png
+Filename: debs/com.tudor.hourglass_1.0.0_iphoneos-arm.deb
+Size: 50464
+MD5sum: ec918a78e81cbebea16cbd9f96ed85f5
+SHA1: 318dba4a9435aac4ebee06b4af458b6c07ec6fea
+SHA256: 0ff8bdaf3d5ab2217d25d0a4bbdd9f44f362ff3e91e5e91decc6d128757664ca
 
 Package: com.tudor.iffound
 Name: If Found
@@ -34,6 +250,24 @@ MD5sum: b5f609275da48d63ce47fc56c7f95820
 SHA1: cec94510c3a0d0e67a2ae107847f45314708a389
 SHA256: e0be6f44352a9e9e72f380513c0e1a451aa705ca3d583d42c6d805d4c07389c2
 
+Package: com.tudor.moon
+Name: Moon
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 206
+Description: Tonight's moon beside the clock
+Depiction: https://legacytudor11pm.github.io/depictions/moon.html
+Icon: https://legacytudor11pm.github.io/icons/moon.png
+Filename: debs/com.tudor.moon_1.0.0_iphoneos-arm.deb
+Size: 43462
+MD5sum: 98f6c48f23c7717c5d6655ca4214329e
+SHA1: 2915a583ef4b3e80e82c3f49497ff620a6ed9e5e
+SHA256: 266e250810a50c12dc878631cd63ef9738b8bfc688d48af2924d070d63f43337
+
 Package: com.tudor.musicbox
 Name: Music Box
 Version: 1.0.0
@@ -51,6 +285,42 @@ Size: 877002
 MD5sum: 6f7004d29795e4d8f2c3f03daaa8d1fd
 SHA1: 4fa6232004f1575253778f0b9851582df4999c1e
 SHA256: 22e4f3bf1bb6a8c47cc8be5ce20cb39818d8eb3152c1a8cde3496bdd939a2c73
+
+Package: com.tudor.nameless
+Name: Nameless
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 204
+Description: Icons without their names
+Depiction: https://legacytudor11pm.github.io/depictions/nameless.html
+Icon: https://legacytudor11pm.github.io/icons/nameless.png
+Filename: debs/com.tudor.nameless_1.0.0_iphoneos-arm.deb
+Size: 41216
+MD5sum: 8975dfabbcb62af03ef5e20319fe3412
+SHA1: e6eaaa4fc22533930f884a4149ae470ac9782f00
+SHA256: 2fc5cde30fba3c04ff1e67b78100f8243ad0228e54c90c9165258b1e87b94f61
+
+Package: com.tudor.nightkeys
+Name: Night Keys
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 209
+Description: A dark keyboard in every app
+Depiction: https://legacytudor11pm.github.io/depictions/nightkeys.html
+Icon: https://legacytudor11pm.github.io/icons/nightkeys.png
+Filename: debs/com.tudor.nightkeys_1.0.0_iphoneos-arm.deb
+Size: 41916
+MD5sum: 4659f7983610fc8a88b46db8173a7d63
+SHA1: 6515a62f97230484ceb1884c1e827a0946b63ad9
+SHA256: 5ecbbf5a2e3866f1fbb6dcb084c0e9254f2f1b7e3930424d061649ae2dcc73e3
 
 Package: com.tudor.onoff
 Name: On Off
@@ -87,3 +357,201 @@ Size: 224792
 MD5sum: caf1b5a49ce384399239c129ebc526f1
 SHA1: 776a87d10111a82e0e51d1457ecb0e41ef88cac0
 SHA256: a8b7048a27f1b97aff8a6fc4108313edc25bc8ff8247556b8a800be038c8a771
+
+Package: com.tudor.pushbutton
+Name: Push Button
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 207
+Description: Icons give way under your finger
+Depiction: https://legacytudor11pm.github.io/depictions/pushbutton.html
+Icon: https://legacytudor11pm.github.io/icons/pushbutton.png
+Filename: debs/com.tudor.pushbutton_1.0.0_iphoneos-arm.deb
+Size: 44770
+MD5sum: 83f7322e8fec8acf09b30380d20933a7
+SHA1: b688824d1c7657f18a3bd237ef9a680c8b88e869
+SHA256: 76a9ff6b07c979c489a8dd445170d977dd87cf950d906a7beca069f0cfd55d12
+
+Package: com.tudor.rolodex
+Name: Rolodex
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 236
+Description: Lists turn like a card file
+Depiction: https://legacytudor11pm.github.io/depictions/rolodex.html
+Icon: https://legacytudor11pm.github.io/icons/rolodex.png
+Filename: debs/com.tudor.rolodex_1.0.0_iphoneos-arm.deb
+Size: 44466
+MD5sum: a8c87eef274c14907e073e0867e5582e
+SHA1: 99b512ad304d8d14ab7427fb67670e1bf6011d21
+SHA256: 22a7372f3a296acae336af565abd0a87f4ab3a27fbeb1d4bf110531a46a786bf
+
+Package: com.tudor.scrollbars
+Name: Scroll Bars
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 256
+Description: Scroll bars you can see
+Depiction: https://legacytudor11pm.github.io/depictions/scrollbars.html
+Icon: https://legacytudor11pm.github.io/icons/scrollbars.png
+Filename: debs/com.tudor.scrollbars_1.0.0_iphoneos-arm.deb
+Size: 49332
+MD5sum: ba510241bc7870b362b8b60292ccc9a7
+SHA1: 7a422d2734af839c4dcbf4a145a2ba902a60e90b
+SHA256: 30764806f3332b13a6c84b363025ad486ded4827e3198987fb935441abf4d38b
+
+Package: com.tudor.swing
+Name: Swing
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 206
+Description: Icons hang from nails
+Depiction: https://legacytudor11pm.github.io/depictions/swing.html
+Icon: https://legacytudor11pm.github.io/icons/swing.png
+Filename: debs/com.tudor.swing_1.0.0_iphoneos-arm.deb
+Size: 45148
+MD5sum: ee6067b9fe04b0bcd474182b3db0c88a
+SHA1: 62346d2a2b2f3fc5d4ec78e9af6b819d6a58ea6b
+SHA256: 07f5f5e617227507044e97b7adad1cea0d886be26b1e8572c6d847c6a251e844
+
+Package: com.tudor.swipeback
+Name: Swipe Back
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 255
+Description: Go back with a swipe, on iOS 6 too
+Depiction: https://legacytudor11pm.github.io/depictions/swipeback.html
+Icon: https://legacytudor11pm.github.io/icons/swipeback.png
+Filename: debs/com.tudor.swipeback_1.0.0_iphoneos-arm.deb
+Size: 50176
+MD5sum: 239a15704d46f34fe7578a2832b65c65
+SHA1: 7242e333f87e3ce904f6e6deda63c7cd307f10a3
+SHA256: a5b683893f8488c6fcf2302b5011604bbd0084c48e2602714c050e2fb19ff6d8
+
+Package: com.tudor.thereandback
+Name: There and Back
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 205
+Description: Tap the clock twice to return
+Depiction: https://legacytudor11pm.github.io/depictions/thereandback.html
+Icon: https://legacytudor11pm.github.io/icons/thereandback.png
+Filename: debs/com.tudor.thereandback_1.0.0_iphoneos-arm.deb
+Size: 42042
+MD5sum: 3b760a12bb81adf8f5628bc5aad42a6d
+SHA1: f30992958cec9caac71cbca90c38a4c51df1a48e
+SHA256: 7d8d68b7f77ce5a50039a6c26e287bdba0af100848c607e3147d7f54c4964711
+
+Package: com.tudor.tube
+Name: Tube
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 225
+Description: Your screen is an old television
+Depiction: https://legacytudor11pm.github.io/depictions/tube.html
+Icon: https://legacytudor11pm.github.io/icons/tube.png
+Filename: debs/com.tudor.tube_1.0.0_iphoneos-arm.deb
+Size: 46632
+MD5sum: 976320ffce3f42826a276bffada659da
+SHA1: 8328e663dc04da57d838a53a3af6a9a0e923f1c4
+SHA256: 4467c70008e0a67235027af748bc77dc4f0bc2257f8b36d0e9dce082975e5f27
+
+Package: com.tudor.typeface
+Name: Typeface
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 224
+Description: Another font for the whole phone
+Depiction: https://legacytudor11pm.github.io/depictions/typeface.html
+Icon: https://legacytudor11pm.github.io/icons/typeface.png
+Filename: debs/com.tudor.typeface_1.0.0_iphoneos-arm.deb
+Size: 45796
+MD5sum: 9d52a3859a21481831d00ad76929eb95
+SHA1: 86ce2efc11fa80b92c40304c59d10b28b1cccd14
+SHA256: 8908442fa1b0ddc1acd20875e0f5bdd2adf5d556d41adda0367f7fff5d55a5bd
+
+Package: com.tudor.updown
+Name: Up Down
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 206
+Description: Change songs with the volume buttons
+Depiction: https://legacytudor11pm.github.io/depictions/updown.html
+Icon: https://legacytudor11pm.github.io/icons/updown.png
+Filename: debs/com.tudor.updown_1.0.0_iphoneos-arm.deb
+Size: 42418
+MD5sum: 5acaf43a40a92c52ff082a5dc7e60aa0
+SHA1: 6b9f572b8b42a5fadf28f6a36159006bd27705bc
+SHA256: fa932e5ea4d85246c8807fdac4a1a891604dd58b429d18c00e1f7462aec5d9b1
+
+Package: com.tudor.warmlight
+Name: Warm Light
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 210
+Description: Less blue in the evening
+Depiction: https://legacytudor11pm.github.io/depictions/warmlight.html
+Icon: https://legacytudor11pm.github.io/icons/warmlight.png
+Filename: debs/com.tudor.warmlight_1.0.0_iphoneos-arm.deb
+Size: 43584
+MD5sum: 64db02bcf7bd5aac2d2108473c6ba8e0
+SHA1: 4f9db3670d64fe0267fb6654549dfe7551c9e21b
+SHA256: 45195a6fb07b001b234075c885a7e2a77fa0fff1bb15c41cdc084577932ed543
+
+Package: com.tudor.wordcount
+Name: Word Count
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 254
+Description: Count, change case, read aloud
+Depiction: https://legacytudor11pm.github.io/depictions/wordcount.html
+Icon: https://legacytudor11pm.github.io/icons/wordcount.png
+Filename: debs/com.tudor.wordcount_1.0.0_iphoneos-arm.deb
+Size: 47370
+MD5sum: 3128b05d7bb7c694475d98807c25f1d1
+SHA1: 5b811d25174ee2a32ead2d01ca7be4f94cd674d2
+SHA256: 195a83798765414827372652dbbc1a2f6e17d37ee8c69e3c5f3e3fc9079ea194
