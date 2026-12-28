@@ -1,0 +1,89 @@
+Package: com.tudor.cracked
+Name: Cracked
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 452
+Description: Knock on the glass and it breaks
+Depiction: https://legacytudor11pm.github.io/depictions/cracked.html
+Icon: https://legacytudor11pm.github.io/icons/cracked.png
+Filename: debs/com.tudor.cracked_1.0.0_iphoneos-arm.deb
+Size: 98726
+MD5sum: e79bc998d5592fa9bc18e1df7de9be9a
+SHA1: f7f53cc1a661529201232869b566cd49fb96b8fe
+SHA256: f0697267ff48448bf121e70beea27e1020764b5538685167ea97d5347047287d
+
+Package: com.tudor.iffound
+Name: If Found
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 256
+Description: A luggage tag on your Lock Screen
+Depiction: https://legacytudor11pm.github.io/depictions/iffound.html
+Icon: https://legacytudor11pm.github.io/icons/iffound.png
+Filename: debs/com.tudor.iffound_1.0.0_iphoneos-arm.deb
+Size: 49008
+MD5sum: b5f609275da48d63ce47fc56c7f95820
+SHA1: cec94510c3a0d0e67a2ae107847f45314708a389
+SHA256: e0be6f44352a9e9e72f380513c0e1a451aa705ca3d583d42c6d805d4c07389c2
+
+Package: com.tudor.musicbox
+Name: Music Box
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 3370
+Description: Your icons play notes
+Depiction: https://legacytudor11pm.github.io/depictions/musicbox.html
+Icon: https://legacytudor11pm.github.io/icons/musicbox.png
+Filename: debs/com.tudor.musicbox_1.0.0_iphoneos-arm.deb
+Size: 877002
+MD5sum: 6f7004d29795e4d8f2c3f03daaa8d1fd
+SHA1: 4fa6232004f1575253778f0b9851582df4999c1e
+SHA256: 22e4f3bf1bb6a8c47cc8be5ce20cb39818d8eb3152c1a8cde3496bdd939a2c73
+
+Package: com.tudor.onoff
+Name: On Off
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 256
+Description: Switches that look like switches
+Depiction: https://legacytudor11pm.github.io/depictions/onoff.html
+Icon: https://legacytudor11pm.github.io/icons/onoff.png
+Filename: debs/com.tudor.onoff_1.0.0_iphoneos-arm.deb
+Size: 55800
+MD5sum: 43bbe1d1a94116c9aeb1dfded2d4f218
+SHA1: 44388c0e6d0a7d68eae0f23f66ccf8848a1b3bc7
+SHA256: 2b127fabea50a15a443d613834dc94718d6bc3be73709dcac41a302696c281fe
+
+Package: com.tudor.onthehour
+Name: On the Hour
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 1077
+Description: Your phone chimes every hour
+Depiction: https://legacytudor11pm.github.io/depictions/onthehour.html
+Icon: https://legacytudor11pm.github.io/icons/onthehour.png
+Filename: debs/com.tudor.onthehour_1.0.0_iphoneos-arm.deb
+Size: 224792
+MD5sum: caf1b5a49ce384399239c129ebc526f1
+SHA1: 776a87d10111a82e0e51d1457ecb0e41ef88cac0
+SHA256: a8b7048a27f1b97aff8a6fc4108313edc25bc8ff8247556b8a800be038c8a771
