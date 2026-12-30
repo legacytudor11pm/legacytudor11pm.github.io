@@ -88,6 +88,24 @@ MD5sum: e79bc998d5592fa9bc18e1df7de9be9a
 SHA1: f7f53cc1a661529201232869b566cd49fb96b8fe
 SHA256: f0697267ff48448bf121e70beea27e1020764b5538685167ea97d5347047287d
 
+Package: com.tudor.curtaincall
+Name: Curtain Call
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 260
+Description: How the screen goes off, and how it opens
+Depiction: https://legacytudor11pm.github.io/depictions/curtaincall.html
+Icon: https://legacytudor11pm.github.io/icons/curtaincall.png
+Filename: debs/com.tudor.curtaincall_1.0.0_iphoneos-arm.deb
+Size: 63708
+MD5sum: d46e6fee6166df1a69a19605f0282687
+SHA1: e14811560b4331eb8325c62842311e60b2773dda
+SHA256: d4e6cb22be64ffadb9d02e2c6f9c3ffbe8ef8129a450faeb8590b8e79fb93793
+
 Package: com.tudor.daysleft
 Name: Days Left
 Version: 1.0.0
