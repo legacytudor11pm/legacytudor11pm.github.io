@@ -570,6 +570,22 @@ MD5sum: ef9bb5ae380af36a05f22df1489efcfa
 SHA1: d5ed2ef2743808f8451e4f2f91c0bc71699f9a43
 SHA256: 3afd11ef33ff41793a1f73cfdcb7d466e36c84ceb5fbc510431a19b6e2e55fc2
 
+Package: com.tudor.voicechanger
+Name: Voice Changer
+Version: 0.9.4
+Architecture: iphoneos-arm
+Maintainer: Tudor Stefan
+Author: Tudor Stefan
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 14.0)
+Installed-Size: 413
+Description: Voice changer
+Filename: debs/com.tudor.voicechanger_0.9.4_iphoneos-arm.deb
+Size: 37042
+MD5sum: ec08f25960404756a1cfca2e4abe7220
+SHA1: 8c403fd035f2a22c8bec62c07e97237238bc9396
+SHA256: 1c153e5bbf1f06d32157d5f35ed4a7df3e89310b4b7ed167058c1485ce1ec03f
+
 Package: com.tudor.warmlight
 Name: Warm Light
 Version: 1.0.0
